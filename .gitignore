@@ -1,0 +1,15 @@
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Mac
+.DS_Store
+
+# Large raw downloads (kept on your computer and in the submission zip, not on GitHub)
+data/raw/*.json
+data/processed/*.csv
+
+# Environment
+.venv/
+venv/

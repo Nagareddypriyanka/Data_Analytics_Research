@@ -1,0 +1,5 @@
+step,datasets,share_of_portal_%
+All datasets,22822,100.0
+Fixed-schedule frequency,4329,19.0
+Checkable (frequency + update date),2056,9.0
+Up to date (not stale),191,0.8

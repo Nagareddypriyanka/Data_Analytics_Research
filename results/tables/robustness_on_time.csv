@@ -1,0 +1,7 @@
+choice,datasets,on_time_rate
+"Main: portal 'updated' date, 10% tolerance",504,0.317
+Looser tolerance (50%),504,0.409
+Without Tusla,504,0.317
+Without Met Éireann,405,0.395
+Latest of portal and file date,504,0.496
+Portal 'metadata_modified' date instead,504,0.627

@@ -1,0 +1,11 @@
+result,value
+Datasets,22822.0
+Checkable share (%),9.0
+H1 chi-square p-value,0.0
+Mann-Whitney p-value (completeness),2.229754390657519e-179
+H1 Cramér's V,0.632
+Fair sample,504.0
+On-time rate (portal date),0.317
+On-time rate (latest date),0.496
+Spearman rho completeness vs overdue,0.272
+Regression R-squared,0.692

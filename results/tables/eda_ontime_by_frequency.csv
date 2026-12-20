@@ -1,0 +1,10 @@
+frequency,datasets,on_time_rate
+Annual,279,0.4
+Biennial,3,0.67
+Bimonthly,1,0.0
+Daily,21,0.0
+Monthly,150,0.19
+Quarterly,30,0.5
+Semiannual,10,0.3
+Three times a year,1,0.0
+Weekly,9,0.0

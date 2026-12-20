@@ -1,0 +1,5 @@
+sample,datasets,on_time_rate
+All checkable,2056,0.093
+Without Tusla,565,0.29
+Without finished-year titles (fair sample),504,0.317
+"Fair sample, looser tolerance (50%)",504,0.409

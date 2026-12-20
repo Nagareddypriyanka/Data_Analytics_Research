@@ -1,0 +1,4 @@
+route,datasets,on_time_rate
+CKAN harvest,210,0.43
+geospatial harvest,44,0.02
+manual,250,0.28

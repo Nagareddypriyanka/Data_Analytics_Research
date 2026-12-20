@@ -1,0 +1,6 @@
+route,datasets,fixed_schedule,checkable,checkable_%
+CSO feed,13921,0,0,0.0
+CKAN harvest,3299,1992,1730,52.4
+manual,3233,2293,282,8.7
+geospatial harvest,2363,44,44,1.9
+other feed,6,0,0,0.0

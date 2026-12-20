@@ -26,6 +26,7 @@ analysis always uses a fixed snapshot. Unit of observation: one dataset.
 | Notebook | Step |
 |---|---|
 | `01_Data_Pull.ipynb` | Download the metadata of every dataset from the CKAN API and save it |
+| `02_Clean_Data.ipynb` | Build the analysis table (route, checkable flag, staleness, completeness) and the auditability funnel |
 
 ## How to run
 ```bash

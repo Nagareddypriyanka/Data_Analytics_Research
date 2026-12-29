@@ -1,0 +1,11 @@
+,first,second
+datasets,22822,22831
+fixed schedule,4329,4327
+checkable,2056,2055
+checkable %,9.0,9.0
+fair sample,504,503
+on time (fair),160,157
+on-time rate (fair),0.317,0.312
+fair sample with a new update (first-snapshot ids),,4
+"metadata_modified changed, updated not",,3634
+datasets in both snapshots,,22820
